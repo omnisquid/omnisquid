@@ -10,7 +10,7 @@ I build practical tools by directing AI: I define the problem, write the instruc
 
 **Service Report Generator** *(working prototype)*
 
-Turns a field technician's rough notes and job photos into a clean, client-facing PDF report. It accepts typed notes in Spanish or English and always writes the report in English. It uses Claude, with a local model as backup.
+Turns a field technician's rough notes into a clean, client-facing PDF report. It accepts typed notes in Spanish or English and always writes the report in English. It uses Claude, with a local model as backup. Captioned job photos are planned next.
 
 I check test reports line by line against the original notes. That has caught a misread abbreviation and an invented name, and led to a glossary and rewritten prompt examples.
 
